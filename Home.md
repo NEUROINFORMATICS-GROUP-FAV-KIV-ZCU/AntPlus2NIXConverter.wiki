@@ -8,10 +8,9 @@ Tým: Mravenci
 * Člen2: Petr Tobiáš tobias12@students.zcu.cz
 
 
-                                                                                      ##AntPlus2NIXConverter
-
-                                                                          ### DOKUMENT SPECIFIKACE POŽADAVKŮ
-                                                                          pro <podsystém nebo vlastnost>
+                                                      ##AntPlus2NIXConverter
+                                                      ### DOKUMENT SPECIFIKACE POŽADAVKŮ
+                                                      pro <podsystém nebo vlastnost>
 
 
  
